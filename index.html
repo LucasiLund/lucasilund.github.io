@@ -3,10 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="cupofjoe.css">
+    <link rel="stylesheet" href="blurgh.css">
     <title>lungt i lund</title>
-
-<p> hello, pls come to my sushi party</p>
 </head>
+<body>
+
+<div class="navbar">
+    <div class="navbartext">
+        <a href="#title" onclick="scrollToTitlePage(event)">hem</a>        <div id="bluebox"> <a href="#" onclick="scrollToPage1(event)"> innehåll </a> </div>
+    </div>
+       <img src="images/linenav.png" alt="linenav">
+</div>
+<div class="titlepage" id="title">
+    <div class="side1">
+        <img src="images/corner1.png" alt="Corner 1">
+        <p>upptäck Lund med mig</p>
+    </div>
+    <div class="middlecontent">
+        
+        <div class = "titleimage">
+            <img src="images/eatingfalafelbk.png" alt="ohno">    
+        </div>
+
+        <div class="title">
+            <p class="titlebigger"> LUCAS </p>
+            <p class="titlesmaller"> tar det </p>
+            <p class="titlebigger"> LUNGT I LUND </p>
+            <p class="subtitle"> ...den bästa tidningen för allt om Lucas i Lund </p>
+        </div>
+
+    </div>  
+
+    <div class="side2">
+        <p>på väldigt skit svenska</p>
+        <img src="images/corner2.png" alt="Corner 2">
+    
+    </div>
+
+</div>
+
+<div class="page1" id="page1">
+    <div class="left-column">
+        <div class="row">
+            <img src="images/road.png">
+        </div>
+        <div class="row"></div>
+        <div class="row"></div>
+        <div class="row"></div>
+        <div class="row"></div>
+        <div class="row"></div>
+    </div>
+    <div class="right-column"></div>
+</div>
+
+
+
+
+
+
+    <footer>
+    
+    </footer>
+
+</body>
 
 </html>
+
+<script>
+ 
+ function scrollToPage1(event) {
+    event.preventDefault(); 
+    const articlesSection = document.getElementById('page1');
+    const navbarHeight = document.querySelector('.navbar').offsetHeight;
+    const offset = -40
+    const articlesTop = articlesSection.offsetTop - navbarHeight + offset;
+    window.scrollTo({
+        top: articlesTop,
+        behavior: 'smooth'
+    });
+}
+
+
+    function scrollToTitlePage(event) {
+        event.preventDefault(); 
+        const titlePageSection = document.getElementById('title');
+        titlePageSection.scrollIntoView({ behavior: 'smooth' });
+    }
+
+</script>
+
